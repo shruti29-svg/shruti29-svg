@@ -90,9 +90,9 @@ I believe in continuous learning, practical implementation, and growing one proj
 
 I'm always open to connecting with data enthusiasts, aspiring analysts, recruiters, and professionals in the fields of Data Analytics and Business Intelligence.
 
--  **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
--  **GitHub:** Explore my repositories and projects.
--  **Email:** YOUR_EMAIL_ADDRESS
+-  **LinkedIn:** www.linkedin.com/in/shruti-c-2a98491b2
+-  **GitHub:** Explore my repositories and projects here https://github.com/shruti29-svg
+-  **Email:** shrutipatel2999@gmail.com
 
 ---
 
