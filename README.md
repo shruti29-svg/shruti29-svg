@@ -1,4 +1,4 @@
-![Shruti Chourey](./shruti-github-banner.gif)
+![Shruti Chourey](./shruti-github-banner%20(1).gif)
 
 # Hi, I'm Shruti Chourey
 
