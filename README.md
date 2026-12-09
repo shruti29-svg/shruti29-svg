@@ -1,67 +1,84 @@
 # Hi, I'm Shruti Chourey
 
-### Aspiring Data Business Analyst | Data Analytics Enthusiast | Business Intelligence Learner
-
-Welcome to my GitHub profile!
-
-I'm an aspiring **Data Business Analyst** passionate about transforming raw data into meaningful insights and helping businesses make smarter, data-driven decisions.
-
-I enjoy exploring datasets, identifying trends, understanding business problems, and presenting insights through dashboards and reports. I'm continuously developing my analytical and technical skills to bridge the gap between data and business strategy.
-
-With an MBA in Dual Specialization (HR & Finance) and 1.8 years of professional experience, I bring a foundation of business understanding that complements my growing interest in Data Analytics and Business Intelligence.
-
----
+### Aspiring Data Business Analyst | Data Analytics | Business Intelligence
 
 ## About Me
 
-- Aspiring Data Business Analyst with a strong interest in Data Analytics and Business Intelligence.
-- MBA graduate with dual specialization in Human Resources and Finance.
-- Interested in solving business problems through data-driven approaches.
-- Passionate about data exploration, visualization, reporting, and analytical problem-solving.
-- Continuously learning new tools and technologies to strengthen my technical expertise.
-- Focused on building practical projects based on real-world business scenarios.
+I'm an aspiring **Data Business Analyst** interested in transforming raw data into meaningful insights that support better business decisions.
 
----
+I hold an **MBA in Dual Specialization (HR & Finance)** and have **1.8 years of professional experience**. I'm developing my technical and analytical skills to combine business understanding with data-driven problem-solving.
+
+I'm passionate about data analysis, business intelligence, dashboard development, and continuous learning.
 
 ## Technical Skills & Tools
 
-**Currently Learning**
-
-| Technology | Areas of Learning |
-|---|---|
-| Advanced Excel | Data Cleaning, Pivot Tables, Advanced Functions, Dashboards |
-| Power BI | Power Query, DAX, Data Modeling, Interactive Dashboards |
-| SQL | Queries, Joins, Filtering, Data Manipulation |
-| Python | Pandas, NumPy, Data Analysis, Data Visualization |
-| Generative AI | AI Applications, AI-assisted Analysis, Productivity |
-| Jira | Project Tracking, Task Management, Workflow Management |
-| Agile | Agile Principles, Scrum, Sprint Planning |
-
----
-
-## Areas of Interest
-
-- Data Analytics
-- Business Intelligence
-- Business Data Analysis
-- Exploratory Data Analysis
-- Data Cleaning and Transformation
-- Data Visualization and Reporting
-- Dashboard Development
-- Sales and Profitability Analysis
-- HR and Workforce Analytics
-- KPI Monitoring and Performance Analysis
-- Business Process Improvement
-- Data-Driven Decision Making
-
----
+| Technology     | Skills & Focus Areas                               |
+| -------------- | -------------------------------------------------- |
+| Advanced Excel | Data Cleaning, Pivot Tables, Functions, Dashboards |
+| Power BI       | Power Query, DAX, Data Modeling, Visualization     |
+| SQL            | Queries, Joins, Filtering, Data Manipulation       |
+| Python         | Pandas, NumPy, Data Analysis                       |
+| Generative AI  | AI Applications and Productivity                   |
+| Jira           | Project Tracking and Task Management               |
+| Agile          | Scrum and Sprint Planning                          |
 
 ## Featured Projects
 
 ### 1. Supply Chain & Inventory Analytics
+
 **Tools:** Power BI
 
-An interactive business intelligence project focused on analyzing sales performance, inventory levels, product profitability, and stock-related metrics. The project uses dashboards to present business insights and support data-driven decision-making.
+Analyzed sales performance, inventory levels, product profitability, and stock metrics through interactive dashboards to generate meaningful business insights.
+
+### 2. E-commerce Sales & Profit Analysis
+
+**Tools:** Power BI, Excel
+
+Developed an interactive business analytics dashboard to explore sales trends, revenue, profitability, and product performance.
+
+### 3. Workforce & Employee Retention Analytics
+
+**Tools:** Microsoft Excel
+
+Analyzed workforce data and employee retention patterns to identify HR trends and generate insights for organizational decision-making.
+
+## Areas of Interest
+
+- Data Analytics & Business Intelligence
+- Business Analysis
+- Data Cleaning & Transformation
+- Exploratory Data Analysis
+- Data Visualization & Reporting
+- Dashboard Development
+- Sales & Profitability Analysis
+- HR & Workforce Analytics
+- Supply Chain Analytics
+- Data-Driven Decision Making
+
+## Education
+
+**Master of Business Administration (MBA)**
+
+Dual Specialization: Human Resources & Finance
+
+My academic and professional background provides a foundation in business operations, financial concepts, and organizational processes.
+
+## Career Objective
+
+To build a career as a **Data Business Analyst**, combining business knowledge, analytical thinking, and technical skills to solve real-world business problems.
+
+Currently focused on strengthening my skills through practical projects and exploring modern data analytics technologies.
+
+## Connect With Me
+
+- **LinkedIn:** [www.linkedin.com/in/shruti-c-2a98491b2](http://www.linkedin.com/in/shruti-c-2a98491b2)
+- **GitHub:** github.com/shruti29-svg
+- **Email:** [shrutipatel2999@gmail.com](mailto\:shrutipatel2999@gmail.com)
+
+---
+
+**"Turning Data into Insights, and Insights into Impact."**
+project uses dashboards to present business insights and support data-driven decision-making.
 
 ### 2. E-commerce Sales & Profit Analysis
 **Tools:** Power BI, Excel
