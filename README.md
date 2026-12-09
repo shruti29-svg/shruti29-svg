@@ -1,3 +1,5 @@
+![Shruti Chourey](./shruti-github-banner.gif)
+
 # Hi, I'm Shruti Chourey
 
 ### Aspiring Data Business Analyst | Data Analytics | Business Intelligence
